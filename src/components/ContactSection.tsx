@@ -88,7 +88,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-serif font-semibold text-charcoal">Call Us</h4>
-                  <p className="text-sm text-gray-600">+91 123 456 7890</p>
+                  <p className="text-sm text-gray-600">+91 9158850826</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -97,7 +97,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-serif font-semibold text-charcoal">Email Us</h4>
-                  <p className="text-sm text-gray-600">hello@sketch.com</p>
+                  <p className="text-sm text-gray-600">sketchinteriors@gmail.com</p>
                 </div>
               </div>
             </div>

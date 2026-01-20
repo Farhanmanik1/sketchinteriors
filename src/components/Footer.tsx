@@ -60,11 +60,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Phone className="text-terracotta flex-shrink-0" size={20} />
-                <a href="tel:+919158850826" className="hover:text-white transition-colors">+91 123 456 7890</a>
+                <a href="tel:+919158850826" className="hover:text-white transition-colors">+91 9158850826</a>
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Mail className="text-terracotta flex-shrink-0" size={20} />
-                <a href="mailto:sketchinterior@gmail.com" className="hover:text-white transition-colors">hello@sketchinterior.com</a>
+                <a href="mailto:sketchinterior@gmail.com" className="hover:text-white transition-colors">sketchinterior@gmail.com</a>
               </li>
             </ul>
           </div>
